@@ -1,0 +1,23 @@
+{
+	"name": "yaak-vitesse",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"start": "yaakcli dev",
+		"build": "yaakcli build",
+		"generate:themes": "bun run ./scripts/generate.ts"
+	},
+	"dependencies": {
+		"@yaakapp/api": "^0.6.6"
+	},
+	"devDependencies": {
+		"@antfu/eslint-config": "^5.2.1",
+		"@total-typescript/tsconfig": "^1.0.4",
+		"@types/bun": "^1.2.21",
+		"@types/node": "^20.14.9",
+		"@yaakapp/cli": "^0.3.1",
+		"eslint": "^9.34.0",
+		"typescript": "^5.5.2",
+		"vitest": "^3.0.5"
+	}
+}
