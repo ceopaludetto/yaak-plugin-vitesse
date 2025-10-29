@@ -8,6 +8,8 @@ const baseURL = "https://raw.githubusercontent.com/antfu/vscode-theme-vitesse/re
 
 async function generateThemeFromName(name: string) {
 	const res = await fetch(`${baseURL}/${name}.json`, { method: "GET" });
+	if (!res.ok) throw new Error(`Failed to fetch theme [${name}] in GitHub`);
+
 	const { colors } = await res.json();
 
 	const theme: ThemeColors = {
@@ -43,10 +45,10 @@ async function generateThemeFromName(name: string) {
 	await destination.write(JSON.stringify(theme));
 }
 
-await Promise.all([
+await Promise.allSettled([
 	generateThemeFromName("vitesse-black"),
 	generateThemeFromName("vitesse-dark"),
 	generateThemeFromName("vitesse-dark-soft"),
 	generateThemeFromName("vitesse-light"),
 	generateThemeFromName("vitesse-light-soft"),
-]);
+]).then((res) => res.filter((item) => item.status === "rejected").forEach((item) => console.log(item.reason.message)));

@@ -1,10 +1,22 @@
 {
-	"name": "yaak-vitesse",
-	"version": "0.0.1",
+	"name": "@ceopaludetto/vitesse-theme",
+	"displayName": "Vitesse Theme",
+	"version": "0.0.3",
 	"private": true,
+	"description": "Anthony Fu's Vitesse theme in Yaak",
+	"author": {
+		"name": "Carlos Paludetto",
+		"email": "ceo.paludetto@gmail.com"
+	},
+	"homepage": "https://github.com/ceopaludetto/yaak-plugin-vitesse",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ceopaludetto/yaak-plugin-vitesse.git"
+	},
 	"scripts": {
 		"start": "yaakcli dev",
 		"build": "yaakcli build",
+		"publish": "yaakcli publish",
 		"generate:themes": "bun run ./scripts/generate.ts"
 	},
 	"dependencies": {

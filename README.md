@@ -1,6 +1,6 @@
-# Vitesse Yaak Plugin
+# Vitesse Yaak Theme
 
-Add [Vitesse](https://github.com/antfu/vscode-theme-vitesse) themes for [Yaak](https://yaak.app/)
+Add [Vitesse](https://github.com/antfu/vscode-theme-vitesse) themes to [Yaak](https://yaak.app/)
 
 | Variant    | Screenshot                                     |
 |------------|------------------------------------------------|
@@ -10,7 +10,13 @@ Add [Vitesse](https://github.com/antfu/vscode-theme-vitesse) themes for [Yaak](h
 | Dark       | ![Vitesse Dark](./assets/dark.png)             |
 | Dark Soft  | ![Vitesse Dark Soft](./assets/dark-soft.png)   |
 
-## Generating
+## Installing
+
+The theme is available in [Yaak's plugin repository](https://yaak.app/plugins/@ceopaludetto/vitesse-theme)
+
+## Development
+
+### Generating themes
 
 To generate the themes, run:
 
@@ -18,7 +24,7 @@ To generate the themes, run:
 bun run generate:themes
 ```
 
-## Development Workflow
+### Workflow
 
 To run for development:
 
